@@ -48,14 +48,14 @@ CDS - A contiguous sequence which begins with, and includes, a start codon and e
 ***Simplified SO terms scheme:***
 
 More details and definitions are here http://www.sequenceontology.org/browser/current\_svn/term/SO:0000316
-<img src="media/image1.png" width="645" height="453" />
+![](https://github.com/epam/NGB/blob/develop/docs/wiki_images/SO.png)
 -   Any RNA has 1 parent (gene or pseudogene).
 -   RNAs and pseudogenic\_transcript features are parents to included exons, splice sites, CDS etc
 -   Gene and pseudogene representation at UCA track shows all the exons of childs and has borders corresponding to outer borders of the outer exons
 -   Duplicated features have same parent as the original one (except : if gene is duplicated a mRNA is created, if pseudogene – pseudogenic\_transcript)
 
 ***Use cases scheme***  
-<img src="media/image2.png" width="689" height="261" />  
+![](https://github.com/epam/NGB/blob/develop/docs/wiki_images/usecases.png)
 Use case is available only when user passed any use case in the level above. For example: user can add feature to UCA only when UCA track is created.
 Note that “Undo/Redo actions” is available only after “Get history” use case.
 “Merge features” case is available only when there are minimum 2 basic features to merge.
@@ -330,6 +330,10 @@ Main scenario:
 3.  User selects “Comments”
 4.  An editable box of comments appears
 
+***Mockups:***
+![UCA menu](https://github.com/epam/NGB/blob/develop/docs/wiki_images/Picture1.png)
+![feature's menu](https://github.com/epam/NGB/blob/develop/docs/wiki_images/Picture3.png)
+
 ***Also needed features*** (the higher in the list the more priority)**:**  
 1.  BLAT search is needed to search homologous regions to annotate
 2.  Vertical line showing exact coordinate.
@@ -338,6 +342,7 @@ Main scenario:
 5.  Bar showing aminoacid sequence - 3 for each strand (all reading frames)
 6.  Exons in the mRNA that are not in the CDS are highlighted
 
+***Use cases availability for features***
 |                                 | gene             | exon                               | mRNA          | miRNA         | ncRNA         | tRNA          | rRNA          | pseudogene    | pseudogenic transcript (PT)   | repeat | transposon |
 |---------------------------------|------------------|------------------------------------|---------------|---------------|---------------|---------------|---------------|---------------|-------------------------------|--------|------------|
 | Create new                      | +                | -                                  | -             | -             | -             | -             | -             | +             | -                             | +      | +          |
