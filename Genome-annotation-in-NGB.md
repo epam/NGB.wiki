@@ -27,39 +27,6 @@ Use case is available only when user passed any use case in the level above. For
 Note that “Undo/Redo actions” is available only after “Get history” use case.
 “Merge features” case is available only when there are minimum 2 basic features to merge.
 
-***Example scenarios:***
-
-**Scenario 1**
-
-Preconditions: reference genome sequence (.fasta) is uploaded to NGB. Automatically created annotation is uploaded to NGB
-1.  User creates UCA track
-2.  User copies feature from auto-ann to UCA
-3.  User changes borders of the new feature in the UCA
-4.  User changes type of the feature in UCA
-5.  User changes reference sequence
-6.  User gets .fasta of the region
-7.  User deletes feature
-
-**Scenario 2**
-
-Preconditions: reference genome sequence (.fasta) is uploaded to NGB. UCA exists and has at least one feature which is not repeat or transposon
-1.  User adds intron in UCA feature
-2.  User creates new feature
-3.  User merges two features
-4.  User duplicates resulting feature in UCA
-5.  User moves feature to the opposite strand
-6.  User gets GFF of the region
-
-**Scenario 3**
-
-Preconditions: reference genome sequence (.fasta) is uploaded to NGB. Automatically created annotation is uploaded to NGB. UCA exists and has at least one feature which is not repeat or transposon
-1.  User sets longest ORF for the region
-2.  User changes reference sequence
-3.  User sets new translation start
-4.  User sets readthrough stop codon
-5.  User edits info about a region in UCA
-6.  User gets history of the region
-7.  User marks actual version
 
 ***Rules***:  
 
