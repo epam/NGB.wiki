@@ -342,7 +342,8 @@ Main scenario:
 5.  Bar showing aminoacid sequence - 3 for each strand (all reading frames)
 6.  Exons in the mRNA that are not in the CDS are highlighted
 
-***Use cases availability for features***
+***Use cases availability for features***  
+
 |                                 | gene             | exon                               | mRNA          | miRNA         | ncRNA         | tRNA          | rRNA          | pseudogene    | pseudogenic transcript (PT)   | repeat | transposon |
 |---------------------------------|------------------|------------------------------------|---------------|---------------|---------------|---------------|---------------|---------------|-------------------------------|--------|------------|
 | Create new                      | +                | -                                  | -             | -             | -             | -             | -             | +             | -                             | +      | +          |
