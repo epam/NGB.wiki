@@ -129,11 +129,11 @@ Form for different changes should contain:
 (+) strand – new nucleotide(s) at the selected position
 (-) strand – new nucleotide(s) at the selected position. 
 Comments – user's comments
-User fills in + or – strand, empty field is auto filled according to complementary rule
+User fills in + or – strand, empty field is auto filled according to complementary rule  
 *Deletion* fields
 Length – a number of deleted nucleotides (from the selected position and to 3 prime of the + strand)
 Comments – user's comments
-*Insertion* fields
+*Insertion* fields  
 (+) strand – new nucleotide(s) at the selected position. 
 (-) strand – new nucleotide(s) at the selected position 
 Comments – user's comments 
