@@ -1,3 +1,32 @@
+
+***Thesaurus:***
+
+­User-created annotation (UCA) - a GFF file that is represented by GUI and can be edited via GUI in NGB.
+Feature – any sequence ontology annotation term with defined coordinates (exon, transcript, gene, pseudogene, repeat, transposon, miRNA, ncRNA, tRNA, rRNA, mRNA, splice sites etc).
+Automatically generated user annotations – .*fasta (if coordinates are present in header)*, .gff3, .gtf, .bed
+GFF3 description: http://gmod.org/wiki/GFF3
+
+UCA track represents features:
+
+Basic features - gene, exon, mRNA, miRNA, ncRNA, tRNA, rRNA, pseudogene, pseudogene transcript, repeat, transposon
+Also marked - readthrough stop codon, CDS leaking exons, start codons, stopcodons, CDS (if start and stop codon is set).
+CDS - A contiguous sequence which begins with, and includes, a start codon and ends with, and includes, a stop codon.
+
+***Simplified SO terms scheme:***
+
+More details and definitions are here http://www.sequenceontology.org/browser/current\_svn/term/SO:0000316
+![](https://github.com/epam/NGB/blob/develop/docs/wiki_images/SO.png)
+-   Any RNA has 1 parent (gene or pseudogene).
+-   RNAs and pseudogenic\_transcript features are parents to included exons, splice sites, CDS etc
+-   Gene and pseudogene representation at UCA track shows all the exons of childs and has borders corresponding to outer borders of the outer exons
+-   Duplicated features have same parent as the original one (except : if gene is duplicated a mRNA is created, if pseudogene – pseudogenic\_transcript)
+
+***Use cases scheme***  
+![](https://github.com/epam/NGB/blob/develop/docs/wiki_images/usecases.png)
+Use case is available only when user passed any use case in the level above. For example: user can add feature to UCA only when UCA track is created.
+Note that “Undo/Redo actions” is available only after “Get history” use case.
+“Merge features” case is available only when there are minimum 2 basic features to merge.
+
 ***Example scenarios:***
 
 **Scenario 1**
@@ -31,34 +60,6 @@ Preconditions: reference genome sequence (.fasta) is uploaded to NGB. Automatica
 5.  User edits info about a region in UCA
 6.  User gets history of the region
 7.  User marks actual version
-
-***Thesaurus:***
-
-­User-created annotation (UCA) - a GFF file that is represented by GUI and can be edited via GUI in NGB.
-Feature – any sequence ontology annotation term with defined coordinates (exon, transcript, gene, pseudogene, repeat, transposon, miRNA, ncRNA, tRNA, rRNA, mRNA, splice sites etc).
-Automatically generated user annotations – .*fasta (if coordinates are present in header)*, .gff3, .gtf, .bed
-GFF3 description: http://gmod.org/wiki/GFF3
-
-UCA track represents features:
-
-Basic features - gene, exon, mRNA, miRNA, ncRNA, tRNA, rRNA, pseudogene, pseudogene transcript, repeat, transposon
-Also marked - readthrough stop codon, CDS leaking exons, start codons, stopcodons, CDS (if start and stop codon is set).
-CDS - A contiguous sequence which begins with, and includes, a start codon and ends with, and includes, a stop codon.
-
-***Simplified SO terms scheme:***
-
-More details and definitions are here http://www.sequenceontology.org/browser/current\_svn/term/SO:0000316
-![](https://github.com/epam/NGB/blob/develop/docs/wiki_images/SO.png)
--   Any RNA has 1 parent (gene or pseudogene).
--   RNAs and pseudogenic\_transcript features are parents to included exons, splice sites, CDS etc
--   Gene and pseudogene representation at UCA track shows all the exons of childs and has borders corresponding to outer borders of the outer exons
--   Duplicated features have same parent as the original one (except : if gene is duplicated a mRNA is created, if pseudogene – pseudogenic\_transcript)
-
-***Use cases scheme***  
-![](https://github.com/epam/NGB/blob/develop/docs/wiki_images/usecases.png)
-Use case is available only when user passed any use case in the level above. For example: user can add feature to UCA only when UCA track is created.
-Note that “Undo/Redo actions” is available only after “Get history” use case.
-“Merge features” case is available only when there are minimum 2 basic features to merge.
 
 ***Rules***:  
 
